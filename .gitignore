@@ -1,0 +1,23 @@
+# Dependencies & build output
+node_modules
+dist
+dist-ssr
+.vercel
+*.tsbuildinfo
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Raw local reference files (keep public/ assets committed!)
+/*.mp4
+/pass-photos.jpg
+/public/images/pass-photos.jpg
+/joseph-professional-suit.jpg
+/Joseph_Kumar_Resume.pdf
